@@ -15,7 +15,6 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Horsie — open-source, local-first AI agent workbench for macOS">
 <meta name="twitter:description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
-<!-- TODO: add og:image / twitter:image once a real screenshot exists (do not invent artwork). -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,7 +23,7 @@
   "description": "Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.",
   "url": "https://horsie.dev/",
   "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "macOS (Apple Silicon)",
+  "operatingSystem": "macOS 13+ (Apple Silicon)",
   "downloadUrl": "https://github.com/blossomstack/horsie/releases/latest",
   "license": "https://opensource.org/license/mit",
   "codeRepository": "https://github.com/blossomstack/horsie",
@@ -34,27 +33,25 @@
 </head>
 <body>
 <header class="wrap nav"><a class="brand" href="/">Horsie</a>
-<nav><a href="/docs">Docs</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
+<nav><a href="/docs">Docs ↗</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
 <main>
 <section class="wrap hero">
 <h1>Your AI agents shouldn't live in one chat window per repo.</h1>
-<p class="lead">Horsie is an open-source, local-first workbench for running AI coding agents across all your projects, with your own API keys. Native macOS app. MIT licensed.</p>
-<p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for macOS</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
-<p class="note">macOS Apple Silicon · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
-<!-- TODO(screenshots): hero screenshot/GIF of the 3-column desktop UI goes here. Pending a real capture from the final UI (#HorsieDev/151). Do not use mock images. -->
-<figure class="shot" data-todo="hero-screenshot"><div>TODO: hero screenshot / GIF placeholder</div></figure>
+<p class="lead">Run Claude Code, Antigravity or any API model as parallel sessions across all your projects. Each project gets a Kanban board and a maintainer bot that coordinates the sessions, and one Inbox collects every approval and question instead of N terminal tabs. Open source (MIT), local-first, bring your own keys.</p>
+<p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for Mac (Apple Silicon)</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
+<p class="note">Apple Silicon (M1 or later) · macOS 13+ · Intel Macs aren't supported yet · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
 </section>
 
 <section class="wrap" id="what">
 <h2>What it is</h2>
 <ul class="grid">
 <li><h3>Spaces</h3><p>Isolated spaces for each project, each with its own workspace folder, sessions, issues, memory and plugins.</p></li>
-<li><h3>Maintainer bots</h3><p>A maintainer bot per space to plan work, triage tasks and coordinate coding sessions.</p></li>
-<li><h3>Pages</h3><p>Agents can publish structured pages for you to read and respond to, instead of long walls of chat.</p></li>
+<li><h3>Maintainer bots</h3><p>A maintainer bot per space to plan work, triage tasks and coordinate coding sessions, and publish structured pages for you to review.</p></li>
+<li><h3>Inbox &amp; Comms</h3><p>One cross-space Inbox for everything waiting on you (decisions, approvals, reviews, credentials), plus a Comms group chat across spaces and bots.</p></li>
 <li><h3>Kanban and schedules</h3><p>A Kanban board per space (<code>todo</code>, <code>in_progress</code>, <code>review</code>, <code>done</code>), plus timers, intervals and cron wake-ups that persist across restarts.</p></li>
-<li><h3>Secret broker</h3><p>Secret handle policies let tools use credentials without agents reading the raw values.</p></li>
-<li><h3>Local-first, bring your own keys</h3><p>Sessions, memory and keys stay on your machine under <code>~/.horsie</code>. Use Anthropic, OpenAI-compatible, Vertex, local servers like Ollama, or the CLIs you already run.</p></li>
-<li><h3>Zero open ports by default</h3><p>The desktop app runs in-process with no network listener. Phone / remote access is opt-in.</p></li>
+<li><h3>Secret broker</h3><p>Reference credentials as <code>{{secret:alias}}</code> handles. Raw values stay out of prompts, transcripts and logs; they're filled in only at the outbound call, and echoed values are scrubbed from tool output.</p></li>
+<li><h3>Local-first, bring your own keys</h3><p>Sessions, memory and keys stay on your machine under <code>~/.horsie</code>. Use Anthropic, OpenAI-compatible, Vertex, local servers like Ollama, or the agent CLIs you already run: Claude Code, Antigravity, Pi.</p></li>
+<li><h3>Zero open ports by default</h3><p>The desktop app runs in-process with no network listener. Remote access (bearer-token HTTP/SSE) is opt-in.</p></li>
 <li><h3>Headless server</h3><p><code>horsie-server</code> runs on Linux (x86_64) and macOS over HTTP/SSE with bearer-token auth.</p></li>
 </ul>
 <p class="fine">iOS companion app: <strong>not available yet</strong>.</p>
@@ -62,12 +59,14 @@
 
 <section class="wrap" id="try">
 <h2>Try it in 30 seconds</h2>
-<p>No API key needed. The offline Demo provider works on first launch.</p>
-<pre><code>shasum -a 256 -c SHA256SUMS.txt --ignore-missing
-tar -xzf Horsie-v0.1.1-darwin-arm64.tar.gz
+<p>No API key needed. The offline Demo provider works on first launch. Paste this into Terminal; it downloads the current release into the current folder, verifies it and installs it:</p>
+<pre><code>TAG=v0.1.1
+curl -LO https://github.com/blossomstack/horsie/releases/download/$TAG/Horsie-$TAG-darwin-arm64.tar.gz
+curl -LO https://github.com/blossomstack/horsie/releases/download/$TAG/SHA256SUMS.txt
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+tar -xzf Horsie-$TAG-darwin-arm64.tar.gz
 xattr -dr com.apple.quarantine Horsie.app
-open Horsie.app</code></pre>
-<p>Download <code>Horsie-&lt;tag&gt;-darwin-arm64.tar.gz</code> and <code>SHA256SUMS.txt</code> from the <a href="https://github.com/blossomstack/horsie/releases/latest">latest release</a> first (adjust the version in the commands to match).</p>
+mv Horsie.app /Applications/ &amp;&amp; open /Applications/Horsie.app</code></pre>
 <p class="warn">The app is currently ad-hoc signed and not notarized, so macOS Gatekeeper will block the first launch. The <code>xattr</code> line above handles it; see the <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a> for the Gatekeeper steps, including System Settings → Privacy &amp; Security → Open Anyway.</p>
 </section>
 
@@ -86,7 +85,7 @@ open Horsie.app</code></pre>
 <section class="wrap" id="help">
 <h2>Help &amp; feedback</h2>
 <p>Found a bug or want a feature? Open a <a href="https://github.com/blossomstack/horsie/issues">GitHub issue</a>, or start a thread in <a href="https://github.com/blossomstack/horsie/discussions">Discussions</a>. Horsie is open source under the MIT License; it does not accept external pull requests, though forks are welcome.</p>
-<p>Security reports go privately to <a href="mailto:security@blossomstack.app">security@blossomstack.app</a> (see the <a href="https://github.com/blossomstack/horsie/blob/main/SECURITY.md">security policy</a>).</p>
+<!--email_off--><p>Report security issues privately via <a href="https://github.com/blossomstack/horsie/security/advisories/new">GitHub Security Advisories</a> (preferred) or <a href="mailto:security@blossomstack.app">security@blossomstack.app</a> (see the <a href="https://github.com/blossomstack/horsie/blob/main/SECURITY.md">security policy</a>).</p><!--/email_off-->
 </section>
 </main>
 <footer class="wrap"><p>© 2026 <a href="https://blossomstack.app">BlossomStack</a> Technologies Inc. · MIT licensed · <a href="https://github.com/blossomstack/horsie">GitHub</a></p></footer>
