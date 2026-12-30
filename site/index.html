@@ -59,14 +59,17 @@
 
 <section class="wrap" id="try">
 <h2>Try it in 30 seconds</h2>
-<p>No API key needed. The offline Demo provider works on first launch. Paste this into Terminal; it downloads the current release into the current folder, verifies it and installs it:</p>
-<pre><code>TAG=v0.1.1
-curl -LO https://github.com/blossomstack/horsie/releases/download/$TAG/Horsie-$TAG-darwin-arm64.tar.gz
-curl -LO https://github.com/blossomstack/horsie/releases/download/$TAG/SHA256SUMS.txt
+<p>No API key needed. The offline Demo provider works on first launch. Paste this into Terminal; it finds the latest release, downloads it into the current folder, verifies its checksum and installs it, stopping at the first error:</p>
+<pre><code>(set -eu
+TAG=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/blossomstack/horsie/releases/latest | sed 's#.*/##')
+case "$TAG" in v[0-9]*) echo "Installing Horsie $TAG" ;; *) echo "Could not find the latest Horsie release; see https://github.com/blossomstack/horsie/releases" &gt;&amp;2; exit 1 ;; esac
+curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/Horsie-$TAG-darwin-arm64.tar.gz
+curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 tar -xzf Horsie-$TAG-darwin-arm64.tar.gz
 xattr -dr com.apple.quarantine Horsie.app
-mv Horsie.app /Applications/ &amp;&amp; open /Applications/Horsie.app</code></pre>
+mv Horsie.app /Applications/
+open /Applications/Horsie.app)</code></pre>
 <p class="warn">The app is currently ad-hoc signed and not notarized, so macOS Gatekeeper will block the first launch. The <code>xattr</code> line above handles it; see the <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a> for the Gatekeeper steps, including System Settings → Privacy &amp; Security → Open Anyway.</p>
 </section>
 
