@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Static landing page for horsie.dev (no dependencies).",
   "scripts": {
-    "build": "rm -rf dist && mkdir dist && cp -R site/. dist/",
+    "build": "sh scripts/check-release-tag.sh && rm -rf dist && mkdir dist && cp -R site/. dist/",
     "preview": "bunx serve dist"
   }
 }
