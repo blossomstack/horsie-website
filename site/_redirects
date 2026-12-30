@@ -1,0 +1,4 @@
+# /docs and everything under it goes to the docs in the GitHub repo.
+# No catch-all / SPA fallback: unknown paths get a real 404 (404.html).
+/docs     https://github.com/blossomstack/horsie/tree/main/docs  301
+/docs/*   https://github.com/blossomstack/horsie/tree/main/docs  301

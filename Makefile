@@ -1,24 +1,6 @@
-.PHONY: setup dev build lint preview check
-
-# Install dependencies
-setup:
-	bun install
-
-# Run the dev server with hot reload
-dev:
-	bun run dev
-
-# Type-check and build for production
+.PHONY: build preview
+# Copy the static site into dist/ (what Cloudflare Pages deploys).
 build:
 	bun run build
-
-# Lint the codebase
-lint:
-	bun run lint
-
-# Preview the production build locally
-preview:
-	bun run preview
-
-# Lint + build (run before committing)
-check: lint build
+preview: build
+	cd dist && python3 -m http.server 8080
