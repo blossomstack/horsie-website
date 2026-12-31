@@ -123,16 +123,15 @@ curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/Horsie-$
 curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 tar -xzf Horsie-$TAG-darwin-arm64.tar.gz
-xattr -dr com.apple.quarantine Horsie.app
 mv Horsie.app /Applications/
 open /Applications/Horsie.app)</code></pre>
-<p class="warn">The app is currently ad-hoc signed and not notarized, so macOS Gatekeeper will block the first launch. The <code>xattr</code> line above handles it; see the <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a> for the Gatekeeper steps, including System Settings → Privacy &amp; Security → Open Anyway.</p>
+<p class="note">macOS releases are Developer ID signed and Apple-notarized, so Gatekeeper opens the app without extra steps. See the <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a> for manual download, updating and uninstalling.</p>
 </section>
 
 <section class="wrap" id="docs">
 <h2>Docs</h2>
 <ul class="links">
-<li><a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">Install</a> — downloads, checksums, Gatekeeper, updating, uninstalling</li>
+<li><a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">Install</a> — downloads, checksums, signing, updating, uninstalling</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/getting-started.md">Getting started</a> — setup wizard and desktop tour</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/providers.md">Providers</a> — API keys, local models, external agent CLIs</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/server.md">Server</a> — running <code>horsie-server</code> headless</li>
