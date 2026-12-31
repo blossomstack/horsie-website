@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
-:root{--fg:#17181c;--mut:#5b6070;--bg:#fff;--acc:#4a58d6;--soft:#f4f5f9}
-@media(prefers-color-scheme:dark){:root{--fg:#ececf1;--mut:#9aa0b4;--bg:#111218;--acc:#8c98ff;--soft:#1a1c25;--btn-fg:#111218}}
+:root{--fg:#17181c;--mut:#5b6070;--bg:#fff;--acc:#4a58d6;--soft:#f4f5f9;--border:rgba(23,24,28,.12);--shot-shadow:0 12px 32px rgba(17,18,24,.14)}
+@media(prefers-color-scheme:dark){:root{--fg:#ececf1;--mut:#9aa0b4;--bg:#111218;--acc:#8c98ff;--soft:#1a1c25;--btn-fg:#111218;--border:rgba(255,255,255,.14);--shot-shadow:0 12px 32px rgba(0,0,0,.5)}}
 body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 a{color:var(--acc)}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
@@ -13,6 +13,17 @@ h2{margin-top:56px}
 .btn{display:inline-block;padding:10px 20px;border-radius:8px;background:var(--acc);color:var(--btn-fg,#fff);text-decoration:none;font-weight:600;margin-right:8px}
 .btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
 .note,.fine{color:var(--mut);font-size:.9rem}
+.hero-shot{margin:32px 0 0}
+.hero-shot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);box-shadow:var(--shot-shadow);background:#0d0d0d}
+.hero-shot figcaption{margin-top:10px;color:var(--mut);font-size:.9rem}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+@media(max-width:720px){.gallery{grid-template-columns:1fr}}
+.shot-card{margin:0;background:var(--soft);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.shot-card a{display:block;background:#0d0d0d;border-bottom:1px solid var(--border)}
+.shot-card img{display:block;width:100%;height:auto}
+.shot-card figcaption{padding:14px 16px}
+.shot-card strong{display:block;margin-bottom:4px;font-size:1rem;color:var(--fg)}
+.shot-card span{display:block;color:var(--mut);font-size:.92rem;line-height:1.45}
 .grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .grid li{background:var(--soft);border-radius:12px;padding:16px 18px}
 .grid h3{margin:0 0 6px;font-size:1.05rem}.grid p{margin:0;color:var(--mut)}

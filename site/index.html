@@ -12,9 +12,14 @@
 <meta property="og:title" content="Horsie — open-source, local-first AI agent workbench for macOS">
 <meta property="og:description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
 <meta property="og:url" content="https://horsie.dev/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://horsie.dev/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Horsie — local-first AI agent workbench for macOS showing spaces, sessions, and a coding session">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Horsie — open-source, local-first AI agent workbench for macOS">
 <meta name="twitter:description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
+<meta name="twitter:image" content="https://horsie.dev/images/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,6 +27,8 @@
   "name": "Horsie",
   "description": "Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.",
   "url": "https://horsie.dev/",
+  "image": "https://horsie.dev/images/og-image.png",
+  "screenshot": "https://horsie.dev/images/hero.png",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "macOS 13+ (Apple Silicon)",
   "downloadUrl": "https://github.com/blossomstack/horsie/releases/latest",
@@ -40,6 +47,13 @@
 <p class="lead">Run Claude Code, Antigravity or any API model as parallel sessions across all your projects. Each project gets a Kanban board and a maintainer bot that coordinates the sessions, and one Inbox collects every approval and question instead of N terminal tabs. Open source (MIT), local-first, bring your own keys.</p>
 <p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for Mac (Apple Silicon)</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
 <p class="note">Apple Silicon (M1 or later) · macOS 13+ · Intel Macs aren't supported yet · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
+<figure class="hero-shot">
+<picture>
+<source srcset="/images/hero.webp" type="image/webp">
+<img src="/images/hero.png" width="2880" height="1716" fetchpriority="high" alt="Horsie desktop workbench showing spaces in the left sidebar, active sessions for the API space, and a coding session migrating /v2/orders to cursor pagination">
+</picture>
+<figcaption>Three-column native macOS workspace: spaces, parallel coding sessions, and live tool-call timelines.</figcaption>
+</figure>
 </section>
 
 <section class="wrap" id="what">
@@ -55,6 +69,48 @@
 <li><h3>Headless server</h3><p><code>horsie-server</code> runs on Linux (x86_64) and macOS over HTTP/SSE with bearer-token auth.</p></li>
 </ul>
 <p class="fine">iOS companion app: <strong>not available yet</strong>.</p>
+</section>
+
+<section class="wrap" id="tour">
+<h2>Inside Horsie</h2>
+<div class="gallery">
+<figure class="shot-card">
+<a href="/images/kanban.png" target="_blank" rel="noopener" aria-label="Open full-size Kanban board screenshot">
+<picture>
+<source srcset="/images/kanban.webp" type="image/webp">
+<img src="/images/kanban.png" width="2880" height="1716" loading="lazy" decoding="async" alt="Per-space Kanban board with Todo, In Progress, Review, and Done columns and labeled issue cards">
+</picture>
+</a>
+<figcaption><strong>Per-space Kanban</strong><span>Track issues across Todo, In Progress, Review and Done alongside each project's sessions and maintainer bot.</span></figcaption>
+</figure>
+<figure class="shot-card">
+<a href="/images/inbox.png" target="_blank" rel="noopener" aria-label="Open full-size User Inbox screenshot">
+<picture>
+<source srcset="/images/inbox.webp" type="image/webp">
+<img src="/images/inbox.png" width="2880" height="1716" loading="lazy" decoding="async" alt="Cross-space User Inbox collecting decisions, PR reviews, and credential requests waiting on the user">
+</picture>
+</a>
+<figcaption><strong>Cross-space Inbox</strong><span>One queue for everything waiting on you—decisions, reviews, approvals and credentials—across every space.</span></figcaption>
+</figure>
+<figure class="shot-card">
+<a href="/images/comms.png" target="_blank" rel="noopener" aria-label="Open full-size Comms group chat screenshot">
+<picture>
+<source srcset="/images/comms.webp" type="image/webp">
+<img src="/images/comms.png" width="2880" height="1716" loading="lazy" decoding="async" alt="Comms group chat where API, WebApp, Docs, and Mobile maintainer bots coordinate a release with the user">
+</picture>
+</a>
+<figcaption><strong>Comms group chat</strong><span>Coordinate across spaces and maintainer bots in one thread with <code>@agent</code> mentions and auto-routing.</span></figcaption>
+</figure>
+<figure class="shot-card">
+<a href="/images/pages.png" target="_blank" rel="noopener" aria-label="Open full-size Interactive Pages screenshot">
+<picture>
+<source srcset="/images/pages.webp" type="image/webp">
+<img src="/images/pages.png" width="2880" height="1716" loading="lazy" decoding="async" alt="Interactive release readiness page with metric cards, status callout, multiple-choice ship decision, and contextual Q&amp;A sidebar">
+</picture>
+</a>
+<figcaption><strong>Interactive Pages</strong><span>Review structured metrics, callouts and decision forms with a contextual Q&amp;A sidebar instead of walls of chat markdown.</span></figcaption>
+</figure>
+</div>
 </section>
 
 <section class="wrap" id="try">
