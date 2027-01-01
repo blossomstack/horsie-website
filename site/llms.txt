@@ -1,15 +1,17 @@
 # Horsie
 
-> Horsie is your personal software factory: an open-source (MIT), local-first workbench for running AI coding agents across many projects while you stay in the loop. It is a native macOS app (Apple Silicon) built in Rust with GPUI, plus a headless server (`horsie-server`, Linux x86_64 or macOS). Bring your own keys. Made by BlossomStack.
+> Horsie is your personal software factory: an open-source (MIT), local-first workbench for running AI coding agents across many projects while you stay in the loop. It comes as a native macOS app (Apple Silicon) built in Rust with GPUI and a headless server (`horsie-server`, Linux x86_64 or macOS Apple Silicon), and both serve a full browser Web UI. Made by BlossomStack.
 
 - Human-in-the-loop: agents plan and build; decisions, approvals, reviews and credential requests wait for you in one cross-space Inbox.
 - Each project gets a Space: its own workspace folder, sessions, memory, plugins (skills, subagents, hooks), Kanban board (todo, in_progress, review, done) and schedules.
-- Maintainer bots plan and coordinate the coding sessions in each space. Comms is a group chat across spaces and bots.
+- Maintainer bots plan and coordinate work in each space. Comms is a group chat across spaces and bots.
 - Interactive Pages: agents publish structured pages (metrics, callouts, decision forms) instead of long chat replies; submitting a page sends your answer back to the session.
-- Providers: Anthropic, OpenAI-compatible (including local servers like Ollama), Google Vertex AI, plus a built-in demo provider that needs no API key.
-- Agent runtimes: Claude Code, Antigravity and Pi CLIs.
-- Local-first: data lives under ~/.horsie. Bring your own keys. The desktop app opens no network ports by default.
-- Not available yet: Windows or Linux desktop builds, Intel Macs, and the native SwiftUI iPhone companion app.
+- Web UI: chat with streaming and approvals, Kanban, Comms, Inbox, Pages, Settings and a Cmd+K Quick Switcher. Light and dark mode, works on a phone.
+- Providers: Anthropic, Anthropic-compatible (Kimi/Moonshot, Z.ai GLM, DeepSeek, MiniMax, OpenRouter, LiteLLM or Bedrock proxies), OpenAI-compatible (OpenAI, Ollama, oMLX, llama.cpp), Google Vertex AI, plus a built-in demo provider that needs no API key.
+- Agent runtimes: Claude Code, Antigravity (ACP) and Pi CLIs, with a permission gate on Claude Code tool calls.
+- Local-first: data lives under ~/.horsie (SQLite + JSONL). No telemetry. Bring your own keys.
+- Server access: token sign-in, then an HttpOnly session cookie. Binding a non-loopback address requires a token. Put it behind TLS or a VPN (such as Tailscale) to reach it from other devices.
+- Not available: Windows or Linux desktop builds, an iOS app (not on the App Store yet; a native SwiftUI iPhone companion is in the works), Intel Macs.
 - Community: no external pull requests. Use GitHub Issues and Discussions. Forks are welcome under MIT.
 - The interactive preview on https://horsie.dev/#demo is a browser-only simulation with canned data.
 
@@ -20,8 +22,8 @@
 - [Latest release](https://github.com/blossomstack/horsie/releases/latest)
 - [Install guide](https://github.com/blossomstack/horsie/blob/main/docs/install.md)
 - [Getting started](https://github.com/blossomstack/horsie/blob/main/docs/getting-started.md)
+- [Headless server and Web UI](https://github.com/blossomstack/horsie/blob/main/docs/server.md)
 - [Providers and runtimes](https://github.com/blossomstack/horsie/blob/main/docs/providers.md)
-- [Headless server](https://github.com/blossomstack/horsie/blob/main/docs/server.md)
 - [Issues](https://github.com/blossomstack/horsie/issues)
 - [Discussions](https://github.com/blossomstack/horsie/discussions)
 - [Security policy](https://github.com/blossomstack/horsie/blob/main/SECURITY.md)
