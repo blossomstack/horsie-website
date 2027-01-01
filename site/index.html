@@ -3,29 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Horsie — open-source, local-first AI agent workbench for macOS</title>
-<meta name="description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
+<title>Horsie — your personal software factory (open-source AI coding agent workbench for macOS)</title>
+<meta name="description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script src="/demo.js" defer></script>
 <link rel="canonical" href="https://horsie.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Horsie">
-<meta property="og:title" content="Horsie — open-source, local-first AI agent workbench for macOS">
-<meta property="og:description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
+<meta property="og:title" content="Horsie — your personal software factory (open-source AI coding agent workbench for macOS)">
+<meta property="og:description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <meta property="og:url" content="https://horsie.dev/">
 <meta property="og:image" content="https://horsie.dev/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Horsie — local-first AI agent workbench for macOS showing spaces, sessions, and a coding session">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Horsie — open-source, local-first AI agent workbench for macOS">
-<meta name="twitter:description" content="Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.">
+<meta name="twitter:title" content="Horsie — your personal software factory (open-source AI coding agent workbench for macOS)">
+<meta name="twitter:description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <meta name="twitter:image" content="https://horsie.dev/images/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Horsie",
-  "description": "Horsie is an open-source, local-first AI agent workbench for macOS. Organize work into spaces with maintainer bots, Kanban and schedules. Bring your own keys. MIT licensed.",
+  "description": "Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.",
   "url": "https://horsie.dev/",
   "image": "https://horsie.dev/images/og-image.png",
   "screenshot": "https://horsie.dev/images/hero.png",
@@ -43,17 +45,16 @@
 <nav><a href="/docs">Docs ↗</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
 <main>
 <section class="wrap hero">
-<h1>Your AI agents shouldn't live in one chat window per repo.</h1>
-<p class="lead">Run Claude Code, Antigravity or any API model as parallel sessions across all your projects. Each project gets a Kanban board and a maintainer bot that coordinates the sessions, and one Inbox collects every approval and question instead of N terminal tabs. Open source (MIT), local-first, bring your own keys.</p>
+<h1>Your personal software factory.</h1>
+<p class="lead">AI agents do the building; you make the calls. Horsie runs Claude Code, Antigravity, Pi or any API model as parallel sessions across all your projects. Each project gets a Space with a maintainer bot, a Kanban board and schedules, and every decision waiting on you lands in one Inbox. Local-first, bring your own keys, open source (MIT).</p>
 <p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for Mac (Apple Silicon)</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
-<p class="note">Apple Silicon (M1 or later) · macOS 13+ · Intel Macs aren't supported yet · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
-<figure class="hero-shot">
-<picture>
-<source srcset="/images/hero.webp" type="image/webp">
-<img src="/images/hero.png" width="2880" height="1716" fetchpriority="high" alt="Horsie desktop workbench showing spaces in the left sidebar, active sessions for the API space, and a coding session migrating /v2/orders to cursor pagination">
-</picture>
-<figcaption>Three-column native macOS workspace: spaces, parallel coding sessions, and live tool-call timelines.</figcaption>
-</figure>
+<p class="note">A native macOS AI coding agent workbench built in Rust with <a href="https://gpui.rs">GPUI</a>, plus <code>horsie-server</code> for headless Linux. A native SwiftUI iPhone companion is in the works (not available yet).<br>Apple Silicon (M1 or later) · macOS 13+ · Intel Macs aren't supported yet · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
+</section>
+
+<section class="demo-sec" id="demo" aria-label="Interactive Horsie preview">
+<p class="demo-hint"><b>Try it:</b> pick an option on the Interactive Page and hit Submit — watch the Space Maintainer update Kanban &amp; Comms.</p>
+<div id="hx-demo" class="hx"><noscript><p>The interactive preview needs JavaScript. See the screenshots below.</p></noscript></div>
+<p class="demo-cap">Simulated in your browser with canned data: no account, no API key, nothing sent anywhere. The real app runs these loops with your own agents and keys.</p>
 </section>
 
 <section class="wrap" id="what">
@@ -73,6 +74,13 @@
 
 <section class="wrap" id="tour">
 <h2>Inside Horsie</h2>
+<figure class="hero-shot">
+<picture>
+<source srcset="/images/hero.webp" type="image/webp">
+<img src="/images/hero.png" width="2880" height="1716" fetchpriority="high" alt="Horsie desktop workbench showing spaces in the left sidebar, active sessions for the API space, and a coding session migrating /v2/orders to cursor pagination">
+</picture>
+<figcaption>Three-column native macOS workspace: spaces, parallel coding sessions, and live tool-call timelines.</figcaption>
+</figure>
 <div class="gallery">
 <figure class="shot-card">
 <a href="/images/kanban.png" target="_blank" rel="noopener" aria-label="Open full-size Kanban board screenshot">
