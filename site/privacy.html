@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Horsie</title>
+<meta name="description" content="Horsie privacy policy: Blossomstack collects no data. The Horsie iOS app talks only to your own Horsie server, which may forward your messages to the AI providers configured there.">
+<link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://horsie.dev/privacy">
+</head>
+<body>
+<!--
+Source of truth: docs/privacy-policy.md in blossomstack/horsie-ios; keep the two in sync.
+TODO: when the iOS app adds push notifications, add a section saying that the device's push
+token and the notification content pass from the user's Horsie server through Apple's push
+notification service (APNs) to the device.
+-->
+<header class="wrap nav"><a class="brand" href="/">Horsie</a>
+<nav><a href="/docs">Docs ↗</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
+<main class="wrap policy">
+<h1>Horsie Privacy Policy</h1>
+<p class="note">Effective December 31, 2026</p>
+<p>Horsie is made by Blossomstack Technologies Inc. ("Blossomstack", "we"). This policy covers the Horsie iOS app and the horsie.dev website.</p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>We don't collect your data.</strong> The app has no Blossomstack account, analytics, advertising, tracking or crash-reporting code, and it doesn't send anything to Blossomstack.</li>
+<li><strong>The app talks only to your own Horsie server</strong>, the one you (or your organization) set up and connect it to.</li>
+<li><strong>Your server may send your messages to AI providers.</strong> Horsie works by passing what you send to the AI models configured on your server (for example Anthropic, OpenAI or Google). Those providers are third parties, and their own privacy policies apply. The app asks for your permission before it sends anything for the first time.</li>
+</ul>
+
+<h2>What the app does</h2>
+<p>Horsie is a companion to a Horsie server that you run yourself, for example on your Mac or on a machine you control. The app connects to the server address you enter and shows your spaces, sessions, issues and messages from that server. Everything you see in the app comes from your server, and everything you send goes to your server.</p>
+
+<h2>Information we collect</h2>
+<p>None. Blossomstack doesn't operate any service that the app sends your information to, and we can't see your messages, attachments, server address or anything else you do in the app.</p>
+<p>If you've turned on <strong>Share With App Developers</strong> in iOS Settings, Apple may share crash reports and app usage statistics with us. Apple controls that sharing; you can turn it off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+
+<h2>Information stored on your device</h2>
+<p>The app keeps the following on your iPhone so it can work:</p>
+<ul>
+<li>the server addresses and names you add, and the access tokens for them (tokens are stored in the iOS Keychain);</li>
+<li>unsent message drafts, your preferences, and your AI-sharing choice for each server;</li>
+<li>a cache of images (such as bot avatars) downloaded from your server.</li>
+</ul>
+<p>Deleting a server in the app removes its access tokens from your device. Deleting the app removes its settings, drafts and cached images. iOS may keep Keychain items after an app is deleted, so delete your servers in the app first if you also want their access tokens removed.</p>
+
+<h2>Information on your Horsie server</h2>
+<p>When you send a message, attach a photo or file, answer a question, or submit a page, the app sends it to your Horsie server, which stores it. The server's owner controls that data, including how long it is kept and how it is deleted. If someone else runs the server you connect to, their policies apply to it.</p>
+<!--email_off--><p>To delete this data, delete it on your server, for example by deleting the sessions or spaces in Horsie or by removing Horsie's data from the machine it runs on. Blossomstack doesn't hold a copy, so there is nothing for us to delete. Data that your server has already sent to an AI provider is kept or deleted under that provider's policies. If you need help, contact <a href="mailto:support@blossomstack.app">support@blossomstack.app</a>.</p><!--/email_off-->
+
+<h2>Third-party AI providers</h2>
+<p>Your Horsie server sends your messages and attachments, together with context such as earlier messages and files the agent works with, to the AI providers it is configured to use, so they can generate responses. Which providers are used is decided by whoever configures the server; they may include Anthropic (Claude and Claude Code), OpenAI, Google (Gemini, Vertex AI and Antigravity), Moonshot AI, DeepSeek, Zhipu AI (Z.ai), or other compatible services. Some of these providers may process data in other countries.</p>
+<p>These providers are third parties. They receive and process that data under their own terms and privacy policies, not this one. Please review them before you allow sharing.</p>
+<p><strong>Your permission.</strong> Before the first message or attachment is sent to a server, the app explains this and asks for your permission. The app asks separately for each server, because each server may use different providers. If you choose <strong>Don't Allow</strong>, nothing is sent and you can still read and browse. You can change your choice at any time in <strong>Settings › Privacy &amp; AI</strong>.</p>
+
+<h2>Attachments and permissions</h2>
+<ul>
+<li><strong>Photos:</strong> the app uses the iOS photo picker, so it can only see the photos you pick. It doesn't ask for access to your photo library.</li>
+<li><strong>Camera:</strong> used only when you choose <strong>Take Photo</strong>, to attach that photo to a message.</li>
+<li><strong>Files:</strong> only the files you choose in the file picker.</li>
+<li><strong>Local network:</strong> used to reach your Horsie server when its address is on your local network. The app doesn't scan or browse your network.</li>
+</ul>
+<p>Attachments are sent to your Horsie server only when you send the message they belong to.</p>
+
+<h2>Cloudflare Access</h2>
+<p>If your server is protected by Cloudflare Access, the app shows your organization's Cloudflare Access sign-in page and keeps the resulting sign-in token on your device. That sign-in is handled by Cloudflare and your identity provider under their own policies.</p>
+
+<h2>This website</h2>
+<p>horsie.dev is a static website hosted on Cloudflare Pages. It has no analytics, advertising or tracking scripts, and we don't set cookies. Like any web host, Cloudflare processes your IP address and standard request information (such as the page requested, time, browser type and referrer) to deliver the site and protect it from abuse, under Cloudflare's own privacy policy. We don't use this information to identify or track you.</p>
+
+<h2>Children</h2>
+<p>Horsie is a tool for developers and is not directed to children under 13. We don't knowingly collect personal information from anyone, including children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we'll update it on this page and change the effective date above. If a change affects what the app shares, the app will ask for your permission again.</p>
+
+<h2>Contact</h2>
+<!--email_off--><p>Questions about this policy: <a href="mailto:support@blossomstack.app">support@blossomstack.app</a></p><!--/email_off-->
+</main>
+<footer class="wrap"><p>© 2026 <a href="https://blossomstack.app">BlossomStack</a> Technologies Inc. · <a href="/privacy">Privacy</a></p></footer>
+</body>
+</html>
