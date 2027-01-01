@@ -9,4 +9,7 @@ case "$tag" in v[0-9]*) ;; *) warn "could not resolve the latest horsie release 
 tarball="Horsie-$tag-darwin-arm64.tar.gz"
 curl -fsSIL -o /dev/null "$repo/releases/download/$tag/$tarball" || warn "$tag has no $tarball"
 curl -fsSL "$repo/releases/download/$tag/SHA256SUMS.txt" | grep -q "  $tarball\$" || warn "$tag SHA256SUMS.txt is missing or does not list $tarball"
-echo "check-release-assets: latest release $tag has $tarball and a matching SHA256SUMS.txt entry"
+server="horsie-server-$tag-linux-x86_64.tar.gz"
+curl -fsSIL -o /dev/null "$repo/releases/download/$tag/$server" || warn "$tag has no $server"
+curl -fsSL "$repo/releases/download/$tag/SHA256SUMS.txt" | grep -q "  $server\$" || warn "$tag SHA256SUMS.txt does not list $server"
+echo "check-release-assets: latest release $tag has $tarball, $server and matching SHA256SUMS.txt entries"

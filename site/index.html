@@ -3,52 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Horsie — your personal software factory (open-source AI coding agent workbench for macOS)</title>
-<meta name="description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
+<title>Horsie — your personal software factory (open-source AI agent workbench for Mac, Linux servers and the browser)</title>
+<meta name="description" content="Horsie is your personal software factory: an open-source, local-first AI agent workbench. Run it as a macOS app or a headless Linux server and use it from any browser, even your phone. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/demo.css">
 <script src="/demo.js" defer></script>
 <link rel="canonical" href="https://horsie.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Horsie">
-<meta property="og:title" content="Horsie — your personal software factory (open-source AI coding agent workbench for macOS)">
-<meta property="og:description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
+<meta property="og:title" content="Horsie — your personal software factory (open-source AI agent workbench for Mac, Linux servers and the browser)">
+<meta property="og:description" content="Horsie is your personal software factory: an open-source, local-first AI agent workbench. Run it as a macOS app or a headless Linux server and use it from any browser, even your phone. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <meta property="og:url" content="https://horsie.dev/">
 <meta property="og:image" content="https://horsie.dev/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Horsie — local-first AI agent workbench for macOS showing spaces, sessions, and a coding session">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Horsie — your personal software factory (open-source AI coding agent workbench for macOS)">
-<meta name="twitter:description" content="Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
+<meta name="twitter:title" content="Horsie — your personal software factory (open-source AI agent workbench for Mac, Linux servers and the browser)">
+<meta name="twitter:description" content="Horsie is your personal software factory: an open-source, local-first AI agent workbench. Run it as a macOS app or a headless Linux server and use it from any browser, even your phone. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.">
 <meta name="twitter:image" content="https://horsie.dev/images/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Horsie",
-  "description": "Horsie is your personal software factory: an open-source, local-first AI coding agent workbench for macOS, built in Rust with GPUI. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.",
+  "description": "Horsie is your personal software factory: an open-source, local-first AI agent workbench. Run it as a macOS app or a headless Linux server and use it from any browser, even your phone. Spaces with maintainer bots, Kanban, Interactive Pages and one Inbox keep you in the loop. Bring your own keys. MIT licensed.",
   "url": "https://horsie.dev/",
   "image": "https://horsie.dev/images/og-image.png",
   "screenshot": "https://horsie.dev/images/hero.png",
   "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "macOS 13+ (Apple Silicon)",
+  "operatingSystem": "macOS 13+ (Apple Silicon) desktop app; headless server for Linux x86_64 and macOS Apple Silicon; Web UI in any modern browser",
   "downloadUrl": "https://github.com/blossomstack/horsie/releases/latest",
   "license": "https://opensource.org/license/mit",
   "codeRepository": "https://github.com/blossomstack/horsie",
+  "isAccessibleForFree": true,
+  "video": {
+    "@type": "VideoObject",
+    "name": "Horsie Web UI walkthrough",
+    "description": "A 30-second tour of the Horsie Web UI on the built-in demo provider: spaces, a coding session, Kanban, Comms, the Inbox and an interactive Page.",
+    "contentUrl": "https://horsie.dev/media/horsie-demo.mp4",
+    "thumbnailUrl": "https://horsie.dev/media/horsie-demo-poster.jpg",
+    "uploadDate": "2027-01-05",
+    "duration": "PT29S"
+  },
   "author": { "@type": "Organization", "name": "BlossomStack Technologies Inc.", "url": "https://blossomstack.app" }
 }
 </script>
 </head>
 <body>
 <header class="wrap nav"><a class="brand" href="/">Horsie</a>
-<nav><a href="/docs">Docs ↗</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
+<nav><a href="#server">Server</a><a href="/docs">Docs ↗</a><a href="https://github.com/blossomstack/horsie">GitHub</a></nav></header>
 <main>
 <section class="wrap hero">
 <h1>Your personal software factory.</h1>
-<p class="lead">AI agents do the building; you make the calls. Horsie runs Claude Code, Antigravity, Pi or any API model as parallel sessions across all your projects. Each project gets a Space with a maintainer bot, a Kanban board and schedules, and every decision waiting on you lands in one Inbox. Local-first, bring your own keys, open source (MIT).</p>
-<p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for Mac (Apple Silicon)</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
-<p class="note">A native macOS AI coding agent workbench built in Rust with <a href="https://gpui.rs">GPUI</a>, plus <code>horsie-server</code> for headless Linux. A native SwiftUI iPhone companion is in the works (not available yet).<br>Apple Silicon (M1 or later) · macOS 13+ · Intel Macs aren't supported yet · early release (v0.1.x) · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
+<p class="lead">AI agents do the building; you make the calls. Horsie runs Claude Code, Antigravity, Pi or any API model as parallel sessions across all your projects. Each project gets a Space with a maintainer bot, a Kanban board and schedules, and every decision waiting on you lands in one Inbox. Use it in the native Mac app, or run it headless on a Linux box and open it from any browser, including your phone. Local-first, bring your own keys, open source (MIT).</p>
+<p class="cta"><a class="btn" href="https://github.com/blossomstack/horsie/releases/latest">Download for Mac (Apple Silicon)</a> <a class="btn ghost" href="#server">Run the Linux server</a> <a class="btn ghost" href="https://github.com/blossomstack/horsie">View on GitHub</a></p>
+<p class="note">Mac app: Apple Silicon (M1 or later), macOS 13+, Intel Macs aren't supported yet · Server: Linux x86_64 or macOS Apple Silicon · early release · <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a></p>
+<figure class="hero-shot">
+<video class="demo" autoplay muted loop playsinline preload="metadata" poster="/media/horsie-demo-poster.jpg" width="1280" height="720" aria-label="30-second Horsie Web UI walkthrough: spaces, a coding session, Kanban, Comms, the Inbox and an interactive Page">
+<source src="/media/horsie-demo-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
+<source src="/media/horsie-demo.mp4" type="video/mp4">
+</video>
+<figcaption>The Horsie Web UI on the built-in demo provider (no API key needed): spaces, parallel coding sessions, Kanban, Comms, the Inbox and interactive Pages.</figcaption>
+</figure>
 </section>
 
 <section class="demo-sec" id="demo" aria-label="Interactive Horsie preview">
@@ -65,11 +82,13 @@
 <li><h3>Inbox &amp; Comms</h3><p>One cross-space Inbox for everything waiting on you (decisions, approvals, reviews, credentials), plus a Comms group chat across spaces and bots.</p></li>
 <li><h3>Kanban and schedules</h3><p>A Kanban board per space (<code>todo</code>, <code>in_progress</code>, <code>review</code>, <code>done</code>), plus timers, intervals and cron wake-ups that persist across restarts.</p></li>
 <li><h3>Secret broker</h3><p>Reference credentials as <code>{{secret:alias}}</code> handles. Raw values stay out of prompts, transcripts and logs; they're filled in only at the outbound call, and echoed values are scrubbed from tool output.</p></li>
-<li><h3>Local-first, bring your own keys</h3><p>Sessions, memory and keys stay on your machine under <code>~/.horsie</code>. Use Anthropic, OpenAI-compatible, Vertex, local servers like Ollama, or the agent CLIs you already run: Claude Code, Antigravity, Pi.</p></li>
-<li><h3>Zero open ports by default</h3><p>The desktop app runs in-process with no network listener. Remote access (bearer-token HTTP/SSE) is opt-in.</p></li>
-<li><h3>Headless server</h3><p><code>horsie-server</code> runs on Linux (x86_64) and macOS over HTTP/SSE with bearer-token auth.</p></li>
+<li><h3>Local-first, bring your own keys</h3><p>Sessions, memory and keys stay on your machine under <code>~/.horsie</code>. No telemetry. Use Anthropic, OpenAI-compatible, Vertex, local servers like Ollama, or the agent CLIs you already run: Claude Code, Antigravity, Pi.</p></li>
+<li><h3>Anthropic-compatible providers</h3><p>Add Kimi (Moonshot), Z.ai GLM, DeepSeek, MiniMax, OpenRouter or a LiteLLM/Bedrock proxy next to your OpenAI-compatible ones, and pick a provider per session or bot.</p></li>
+<li><h3>Web UI</h3><p>A full browser UI: chat with streaming and approvals, Kanban, Comms, the Inbox, interactive Pages, Settings and a <kbd>⌘K</kbd> Quick Switcher. Light and dark mode, and it works on a phone.</p></li>
+<li><h3>Zero open ports by default</h3><p>The desktop app runs in-process with no network listener. Remote access (bearer-token HTTP/SSE and the Web UI) is opt-in.</p></li>
+<li><h3>Headless server</h3><p><code>horsie-server</code> runs on Linux (x86_64) and macOS (Apple Silicon) over HTTP/SSE with token auth, and serves the Web UI at <code>/</code>.</p></li>
 </ul>
-<p class="fine">iOS companion app: <strong>not available yet</strong>.</p>
+<p class="fine">Desktop app: macOS on Apple Silicon only; Windows and Linux desktop builds aren't released yet. iOS companion app: <strong>not available yet</strong>.</p>
 </section>
 
 <section class="wrap" id="tour">
@@ -136,6 +155,21 @@ open /Applications/Horsie.app)</code></pre>
 <p class="note">macOS releases are Developer ID signed and Apple-notarized, so Gatekeeper opens the app without extra steps. See the <a href="https://github.com/blossomstack/horsie/blob/main/docs/install.md">install guide</a> for manual download, updating and uninstalling.</p>
 </section>
 
+<section class="wrap" id="server">
+<h2>Run it headless, open it in a browser</h2>
+<p>Put <code>horsie-server</code> on a Linux x86_64 box (or an Apple Silicon Mac) and use the same workbench from your laptop or phone. On Linux, this finds the latest release, verifies its checksum and starts the server on <code>127.0.0.1:7420</code>:</p>
+<pre><code>(set -eu
+TAG=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/blossomstack/horsie/releases/latest | sed 's#.*/##')
+case "$TAG" in v[0-9]*) echo "Installing horsie-server $TAG" ;; *) echo "Could not find the latest Horsie release; see https://github.com/blossomstack/horsie/releases" &gt;&amp;2; exit 1 ;; esac
+curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/horsie-server-$TAG-linux-x86_64.tar.gz
+curl -fLO https://github.com/blossomstack/horsie/releases/download/$TAG/SHA256SUMS.txt
+sha256sum --check --ignore-missing SHA256SUMS.txt
+tar -xzf horsie-server-$TAG-linux-x86_64.tar.gz
+./horsie-server-$TAG-linux-x86_64/horsie-server)</code></pre>
+<p>Open <code>http://127.0.0.1:7420/</code> and sign in with the token in <code>~/.horsie/server.token</code>. The browser swaps it for an <code>HttpOnly</code> session cookie, so the token never appears in a URL.</p>
+<p class="note">To reach it from another device, put it behind TLS or a private VPN such as Tailscale or WireGuard. Binding a non-loopback address requires a token. The Mac app can serve the same Web UI when you turn on remote access. See the <a href="https://github.com/blossomstack/horsie/blob/main/docs/server.md">server guide</a>.</p>
+</section>
+
 <section class="wrap" id="docs">
 <h2>Docs</h2>
 <ul class="links">
@@ -143,6 +177,7 @@ open /Applications/Horsie.app)</code></pre>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/getting-started.md">Getting started</a> — setup wizard and desktop tour</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/providers.md">Providers</a> — API keys, local models, external agent CLIs</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/server.md">Server</a> — running <code>horsie-server</code> headless</li>
+<li><a href="https://github.com/blossomstack/horsie/blob/main/docs/server.md#7-web-ui">Web UI</a> — signing in from a browser, shortcuts</li>
 <li><a href="https://github.com/blossomstack/horsie/blob/main/docs/troubleshooting.md">Troubleshooting</a></li>
 </ul>
 <p><a href="/docs">All docs on GitHub</a></p>
